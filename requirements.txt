@@ -1,0 +1,12 @@
+torch
+torchvision
+torchmetrics[detection]
+pycocotools
+torchinfo
+transformers
+numpy
+matplotlib
+Pillow
+scikit-learn
+tqdm
+jupyterlab
